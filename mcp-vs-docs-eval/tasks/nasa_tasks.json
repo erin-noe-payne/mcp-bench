@@ -1,0 +1,230 @@
+[
+  {
+    "task_id": "nasa_001",
+    "task_description": "Retrieve the Astronomy Picture of the Day for today and then get 3 random APODs to compare",
+    "fuzzy_description": "Show me today's astronomy picture and then surprise me with 3 random ones from the archive",
+    "difficulty": "easy",
+    "expected_tools": [
+      "get_astronomy_picture_of_day",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_002",
+    "task_description": "Get Mars Curiosity rover's mission manifest and then retrieve photos from its most recent sol using the NAVCAM camera",
+    "fuzzy_description": "I want to see the latest navigation camera photos from the Curiosity rover on Mars",
+    "difficulty": "easy",
+    "expected_tools": [
+      "get_mars_rover_manifest",
+      "get_mars_rover_photos"
+    ]
+  },
+  {
+    "task_id": "nasa_003",
+    "task_description": "Browse the asteroid dataset and then lookup detailed information for asteroid ID 3542519",
+    "fuzzy_description": "Can you find me details about asteroid 3542519? Start by showing me what's in the database",
+    "difficulty": "easy",
+    "expected_tools": [
+      "browse_asteroids",
+      "get_asteroid_lookup"
+    ]
+  },
+  {
+    "task_id": "nasa_004",
+    "task_description": "Get available EPIC image dates for natural collection and then retrieve images from the most recent date",
+    "fuzzy_description": "Show me the latest Earth photos from the EPIC camera in natural color",
+    "difficulty": "easy",
+    "expected_tools": [
+      "get_epic_dates",
+      "get_epic_imagery_by_date"
+    ]
+  },
+  {
+    "task_id": "nasa_005",
+    "task_description": "Check Earth imagery assets available for coordinates 37.7749\u00b0N, 122.4194\u00b0W (San Francisco) from 30 days ago, then retrieve the actual imagery",
+    "fuzzy_description": "I need a satellite image of San Francisco from about a month ago",
+    "difficulty": "easy",
+    "expected_tools": [
+      "get_earth_assets",
+      "get_earth_imagery"
+    ]
+  },
+  {
+    "task_id": "nasa_006",
+    "task_description": "Get all solar flare events from the past 30 days, then retrieve coronal mass ejection data for the same period to correlate events",
+    "fuzzy_description": "What solar flares happened in the last month and were there any coronal mass ejections around the same time?",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_solar_flare",
+      "get_coronal_mass_ejection"
+    ]
+  },
+  {
+    "task_id": "nasa_007",
+    "task_description": "Get asteroids approaching Earth in the past 7 days, identify the closest one, then lookup its detailed information",
+    "fuzzy_description": "Which asteroid came closest to Earth this past week? I want all the details about it",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_asteroids_feed",
+      "get_asteroid_lookup"
+    ]
+  },
+  {
+    "task_id": "nasa_008",
+    "task_description": "Retrieve DONKI notifications for the past 30 days filtered for geomagnetic storms, then get detailed geomagnetic storm data for that period, and correlate with solar flare activity",
+    "fuzzy_description": "Were there any geomagnetic storms in the past month? Show me the alerts and what solar activity caused them",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_notifications",
+      "get_geomagnetic_storm",
+      "get_solar_flare"
+    ]
+  },
+  {
+    "task_id": "nasa_009",
+    "task_description": "Get Mars Perseverance rover manifest, retrieve photos from sol 100 using FHAZ camera, then get Curiosity photos from the same Earth date for comparison",
+    "fuzzy_description": "Compare front hazard camera photos from Perseverance's 100th sol with what Curiosity saw on the same Earth day",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_mars_rover_manifest",
+      "get_mars_rover_photos",
+      "get_mars_rover_photos"
+    ]
+  },
+  {
+    "task_id": "nasa_010",
+    "task_description": "Query exoplanet data for planets in the habitable zone, get APOD from 7 days ago, then retrieve 2 random APODs related to exoplanets",
+    "fuzzy_description": "Tell me about habitable exoplanets and show me some cool space pictures about them from the past week",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_exoplanet_data",
+      "get_astronomy_picture_of_day",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_011",
+    "task_description": "Get solar energetic particle events from the past 30 days, retrieve radiation belt enhancement data for the same period, then get high speed stream data to identify correlations",
+    "fuzzy_description": "I'm studying space radiation - show me all the particle events, radiation belt changes, and solar wind streams from the last month",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_solar_energetic_particle",
+      "get_radiation_belt_enhancement",
+      "get_hight_speed_stream"
+    ]
+  },
+  {
+    "task_id": "nasa_012",
+    "task_description": "Get EPIC imagery dates for enhanced collection, retrieve images from 15 days ago, then get Earth imagery for New York City (40.7128\u00b0N, 74.0060\u00b0W) from the same date",
+    "fuzzy_description": "Show me what Earth looked like from space about 2 weeks ago, both the full disk view and a closeup of New York",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_epic_dates",
+      "get_epic_imagery_by_date",
+      "get_earth_imagery"
+    ]
+  },
+  {
+    "task_id": "nasa_013",
+    "task_description": "Browse asteroids, get feed for past 7 days, lookup the largest asteroid by estimated diameter, then get APOD from the date of its closest approach",
+    "fuzzy_description": "What was the biggest asteroid that passed by Earth this week, and show me the astronomy picture from when it was closest",
+    "difficulty": "medium",
+    "expected_tools": [
+      "browse_asteroids",
+      "get_asteroids_feed",
+      "get_asteroid_lookup",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_014",
+    "task_description": "Get WSA+Enlil simulation data for the past 30 days, retrieve CME events for the same period, then get magnetopause crossing data to validate simulation predictions",
+    "fuzzy_description": "Show me the solar wind simulations from the past month and check if they correctly predicted the actual CME impacts on Earth's magnetosphere",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_wsa_enlil_simulation",
+      "get_coronal_mass_ejection",
+      "get_magnetopause_crossing"
+    ]
+  },
+  {
+    "task_id": "nasa_015",
+    "task_description": "Query exoplanet archive for planets discovered by Kepler mission, get Mars Curiosity manifest, retrieve photos from sol 1000, then get APOD from that same Earth date",
+    "fuzzy_description": "Show me Kepler's exoplanet discoveries, what Curiosity saw on its 1000th Martian day, and the astronomy picture from that same day on Earth",
+    "difficulty": "medium",
+    "expected_tools": [
+      "get_exoplanet_data",
+      "get_mars_rover_manifest",
+      "get_mars_rover_photos",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_016",
+    "task_description": "Get all DONKI notifications for CME events in the past 30 days, retrieve detailed CME data, get corresponding geomagnetic storm data, solar flare data, and check for radiation belt enhancements to build a complete space weather event timeline",
+    "fuzzy_description": "I need a complete timeline of space weather from the past month - all the CME alerts, the actual events, resulting geomagnetic storms, the solar flares that caused them, and any radiation effects",
+    "difficulty": "hard",
+    "expected_tools": [
+      "get_notifications",
+      "get_coronal_mass_ejection",
+      "get_geomagnetic_storm",
+      "get_solar_flare",
+      "get_radiation_belt_enhancement"
+    ]
+  },
+  {
+    "task_id": "nasa_017",
+    "task_description": "Get asteroid feed for past 7 days, identify potentially hazardous asteroids, lookup details for the closest one, get Earth imagery for the coordinates where it would appear largest in sky, then retrieve APOD from closest approach date and get 2 random asteroid-related APODs",
+    "fuzzy_description": "Find the most dangerous asteroid from this week, show me a satellite view of where it appeared in the sky, and give me some dramatic space pictures about asteroids including the one from when it passed",
+    "difficulty": "hard",
+    "expected_tools": [
+      "get_asteroids_feed",
+      "get_asteroid_lookup",
+      "get_earth_imagery",
+      "get_astronomy_picture_of_day",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_018",
+    "task_description": "Get EPIC dates for natural collection, retrieve imagery from 20 days ago, get Earth assets and imagery for Amazon rainforest (3.4653\u00b0S, 62.2159\u00b0W) from same date, get Mars Perseverance photos from that Earth date, then retrieve APOD from that date",
+    "fuzzy_description": "Compare what Earth and Mars looked like about 3 weeks ago - show me the full Earth, a closeup of the Amazon, what Perseverance saw on Mars, and the astronomy picture of the day",
+    "difficulty": "hard",
+    "expected_tools": [
+      "get_epic_dates",
+      "get_epic_imagery_by_date",
+      "get_earth_assets",
+      "get_earth_imagery",
+      "get_mars_rover_photos",
+      "get_astronomy_picture_of_day"
+    ]
+  },
+  {
+    "task_id": "nasa_019",
+    "task_description": "Get solar flare notifications from past 30 days, retrieve detailed solar flare data, get CME data for same period, check for solar energetic particle events, get geomagnetic storm data, then retrieve WSA+Enlil simulations to validate the Sun-to-Earth event chain",
+    "fuzzy_description": "Track a complete space weather event from the Sun to Earth over the past month - flare alerts, the actual flares, ejected material, particle radiation, geomagnetic impacts, and the computer models that predicted it all",
+    "difficulty": "hard",
+    "expected_tools": [
+      "get_notifications",
+      "get_solar_flare",
+      "get_coronal_mass_ejection",
+      "get_solar_energetic_particle",
+      "get_geomagnetic_storm",
+      "get_wsa_enlil_simulation"
+    ]
+  },
+  {
+    "task_id": "nasa_020",
+    "task_description": "Query exoplanet data for TRAPPIST-1 system planets, get asteroids from past 7 days, lookup the fastest moving asteroid, get both Curiosity and Perseverance manifests, retrieve latest photos from both rovers' MAST cameras, then get APOD from today and 3 random space-related APODs",
+    "fuzzy_description": "Give me a grand tour of space exploration - TRAPPIST-1 planets, this week's fastest asteroid, the latest mast camera views from both Mars rovers, and some amazing astronomy pictures including today's",
+    "difficulty": "hard",
+    "expected_tools": [
+      "get_exoplanet_data",
+      "get_asteroids_feed",
+      "get_asteroid_lookup",
+      "get_mars_rover_manifest",
+      "get_mars_rover_photos",
+      "get_astronomy_picture_of_day"
+    ]
+  }
+]
